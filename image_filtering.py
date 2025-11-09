@@ -34,7 +34,7 @@ def download_lena_image():
     Download Lena image if not exists
     Tải ảnh Lena nếu chưa có
     """
-    lena_path = "lena.png"
+    lena_path = "lungn1062.jpeg"
     if not os.path.exists(lena_path):
         # Use a standard Lena image URL or create a test image
         # Sử dụng URL ảnh Lena chuẩn hoặc tạo ảnh test

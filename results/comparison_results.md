@@ -5,11 +5,11 @@
 
 | Method / Phương pháp | PSNR (dB) |
 |---------------------|-----------|
-| Noisy Image / Ảnh có nhiễu | 22.6031 |
-| Mean Filter (3x3) | 20.9638 |
-| Gaussian Filter (σ=1) | 21.3819 |
-| Median Filter (3x3) | 27.3204 |
-| Laplacian Sharpening | 8.3271 |
+| Noisy Image / Ảnh có nhiễu | 20.2507 |
+| Mean Filter (3x3) | 29.6365 |
+| Gaussian Filter (σ=1) | 30.9688 |
+| Median Filter (3x3) | 27.8284 |
+| Laplacian Sharpening | 7.1204 |
 
 ## Analysis / Phân tích
 
